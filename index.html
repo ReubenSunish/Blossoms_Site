@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Blossoms 2027 event hub for Computer Science & Engineering and Architecture. Explore events, schedules, certificates, and student guidance.">
+<title>Blossoms 2027 | CSE × Architecture</title>
+<link rel="icon" href="/assets/mark.png">
+<link rel="stylesheet" href="styles.css">
+<script>
+  try {
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        !sessionStorage.getItem('blossoms-lantern-reveal')) {
+      document.documentElement.classList.add('lantern-opening');
+      setTimeout(() => document.documentElement.classList.remove('lantern-opening'), 5000);
+    }
+  } catch {}
+</script>
+<script type="module" src="/app.js"></script>
+</head>
+<body id="top">
+<div class="lantern-intro" id="lantern-intro" role="region" aria-label="Opening lantern animation">
+  <div class="lantern-sky" aria-hidden="true"></div>
+  <button type="button" class="intro-skip">Skip intro</button>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top"><img src="/assets/mark.png" alt="" width="36" height="36"><span data-festival>Blossoms 2027</span></a>
+    <nav aria-label="Main navigation"><a href="#collaboration">The setting</a><a href="#events">Programme</a><a href="#schedule">Schedule</a><a href="#team">Team</a><a href="#gallery">Gallery</a></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="hero-shell" id="courtyard"><section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="team-lavender-label">Team Lavender</p>
+      <p class="eyebrow" id="campus">CHRIST University · Kengeri Campus</p>
+      <h1 id="hero-title">Blossoms <em>2027</em></h1>
+      <p class="hero-team" id="hero-team">Computer Science Engineering × Architecture</p>
+      <p class="hero-description" id="festival-description">An interdepartmental festival of performance, writing, and visual arts.</p>
+      <div class="actions"><a class="button primary" href="#events">Explore the programme</a><a class="button secondary" href="#gallery">Visit the gallery</a></div>
+    </div>
+    <figure class="hero-art">
+      <div class="courtyard">
+        <img src="/assets/lavender-crew.jpg" width="1024" height="768" alt="Students gathered beneath the purple Lavender Haze arch at CHRIST University" fetchpriority="high">
+      </div>
+      <figcaption><span>Lavender Haze at Blossoms</span></figcaption>
+    </figure>
+  </section></div>
+  <section class="wrap section" id="collaboration">
+    <div class="section-heading"><div><p class="eyebrow">The festival setting</p><h2>A Place To Gather</h2></div></div>
+    <div class="courtyard-gallery">
+      <figure class="colonnade">
+        <img src="/assets/blossoms-gathering.jpg" alt="Students and faculty gathered in front of the Lavender Haze arch beneath the Blossoms tree" width="1024" height="682" loading="lazy">
+      </figure>
+      <div class="materials">
+        <img src="/assets/blossoms-banner.jpg" alt="The hand-painted Blossoms Be The Best banner hung on a campus tree with ribbons" width="1024" height="682" loading="lazy">
+        <div class="material-copy"><p id="architecture-copy"></p><p id="courtyard-copy"></p></div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section programme" id="events">
+    <div class="section-heading"><div><p class="eyebrow"><span></span> The programme</p><h2>Find Your Event</h2></div></div>
+    <div id="filters" class="filters" role="group" aria-label="Filter events by category"></div>
+    <p id="filter-status" class="sr-only" aria-live="polite"></p>
+    <div id="event-list" class="event-list"></div>
+    <noscript><p>Enable JavaScript to view the event listings and schedule.</p></noscript>
+  </section>
+  <section class="section tinted" id="schedule">
+    <div class="wrap schedule-wrap">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> Festival dates</p><h2>Event Schedule</h2></div></div>
+      <div class="schedule-switch filters" role="group" aria-label="Schedule stage"><button type="button" data-stage="deanery" aria-pressed="true">Deanery round</button><button type="button" data-stage="finals" aria-pressed="false">Inter-deanery finals</button></div>
+      <div class="schedule-stage">
+        <img class="schedule-tiara" src="/assets/tiara.png" alt="" aria-hidden="true" loading="lazy">
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Event timetable">
+          <table><caption id="schedule-caption" class="sr-only">Deanery round schedule</caption><thead><tr><th scope="col">Event</th><th scope="col">Date</th></tr></thead><tbody id="schedule-rows"></tbody></table>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" id="certificates">
+    <div class="section-heading"><div><p class="eyebrow"><span></span> Announcements</p><h2>Certificates</h2></div></div>
+    <div class="certificates-layout">
+      <aside class="certificate">
+        <img class="certificate-blossom" src="/assets/sundrop-patch.png" alt="" aria-hidden="true" loading="lazy">
+        <p class="eyebrow">Certificate distribution</p><h3 id="certificate-date"></h3><p id="certificate-details"></p>
+      </aside>
+      <div class="certificates-mascot" aria-hidden="true">
+        <img src="/assets/maximus.png" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+  <section class="section team-section" id="team">
+    <img class="team-tower" src="/assets/tower.png" alt="" aria-hidden="true" loading="lazy">
+    <div class="wrap"><div class="section-heading"><div><p class="eyebrow">The joint team</p><h2>Meet The Team</h2></div></div>
+    <div id="team-grid" class="department-grid"></div>
+    <div id="coordinator-group" class="coordinator-group"><h3>Festival Coordinators</h3><div id="coordinator-grid" class="coordinator-grid"></div></div></div>
+  </section>
+  <section class="wrap section" id="gallery">
+    <div class="section-heading"><div><p class="eyebrow">The gallery</p><h2>Scenes From Blossoms</h2></div></div>
+    <div class="gallery-carousel" id="gallery-carousel" role="region" aria-roledescription="carousel" aria-label="Scenes From Blossoms">
+      <div class="gallery-stage" id="gallery-stage"></div>
+      <div class="gallery-bar">
+        <div class="gallery-meta">
+          <h3 id="gallery-active-title"></h3>
+          <p id="gallery-active-caption"></p>
+        </div>
+        <div class="gallery-nav">
+          <button type="button" class="button secondary gallery-btn" id="carousel-prev" aria-label="Previous gallery image">← Prev</button>
+          <div class="gallery-dots" id="gallery-dots" role="tablist" aria-label="Gallery slides"></div>
+          <button type="button" class="button secondary gallery-btn" id="carousel-next" aria-label="Next gallery image">Next →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section participate" id="participate">
+    <img class="participate-glow" src="/assets/sundrop-glow.jpg" alt="" aria-hidden="true" loading="lazy">
+    <div class="wrap participation-grid">
+      <div><p class="eyebrow"><span></span> CSE × Architecture</p><h2>Take Part In Blossoms</h2><p id="why-join"></p></div>
+      <div class="participation-steps">
+        <div><h3>Express Your Interest</h3><p id="join-steps"></p></div>
+        <div><h3>Get Guidance</h3><p id="guidance"></p></div>
+        <div><h3>Send Private Feedback</h3><p id="feedback-note"></p><a id="feedback-link" class="button light" hidden>Email the Blossoms team</a></div>
+      </div>
+    </div>
+  </section>
+  <section class="finale" aria-labelledby="finale-title">
+    <img src="/assets/open-mic.jpg" alt="" width="1024" height="682" loading="lazy">
+    <div class="wrap finale-content">
+      <p class="eyebrow" data-festival>Blossoms 2027</p><h2 id="finale-title">See You<br>At Blossoms.</h2>
+      <div class="actions"><a class="button primary" href="#events">Back to the programme</a></div>
+    </div>
+  </section>
+</main>
+<dialog id="gallery-dialog" aria-labelledby="gallery-title">
+  <form method="dialog" class="gallery-close"><button type="submit" class="button secondary" aria-label="Close gallery">Close</button></form>
+  <figure><img id="gallery-image" alt=""><figcaption><h2 id="gallery-title"></h2><p id="gallery-caption"></p></figcaption></figure>
+  <div class="gallery-controls"><button type="button" class="button secondary" id="gallery-previous">Previous image</button><button type="button" class="button secondary" id="gallery-next">Next image</button></div>
+</dialog>
+<footer><div class="wrap footer-inner"><a class="brand" href="#top"><img src="/assets/mark.png" alt="" width="32" height="32"><span data-festival>Blossoms 2027</span></a><span id="footer-team">Computer Science Engineering × Architecture</span><div class="footer-links"><a href="#certificates">Certificates</a><a href="#participate">Participate</a><span id="social-links"></span><a href="#top">Back to top</a></div></div></footer>
+</body>
+</html>
