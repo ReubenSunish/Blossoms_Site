@@ -10,7 +10,7 @@ export default {
   },
   collaboration: {
     intro: "",
-    architecture: "Students and faculty gathered under the campus trees beneath the hand-painted Lavender Haze arch — the heartbeat of Blossoms on the CHRIST University, Kengeri Campus.",
+    architecture: "Laughter and lively courtyard games unfolded beneath the campus trees — from headphone challenges to candid festival moments shared between events.",
     courtyard: "The Blossoms banner, hand-lettered and flower-adorned, hung on the courtyard tree and set the tone: Be The Best.",
   },
   departments: [
